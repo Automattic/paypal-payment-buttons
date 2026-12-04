@@ -30,6 +30,7 @@ This is an alpha version! The changes listed here are not final.
 ### Fixed
 - Editor: Stop replacing Jetpack's editor data, which removed the Excerpt field from the post editor on sites that also use Jetpack.
 - Keep the fields of a payment link that the block does not edit when the block is saved.
+- Load the block stylesheet only on pages that show the block.
 - Save a payment button with unpriced variants again.
 - Stop telling editors and authors that PayPal is disconnected when they simply do not manage the connection, and stop offering them a reconnect flow they cannot complete.
 
