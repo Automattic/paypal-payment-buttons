@@ -28,10 +28,16 @@ This is an alpha version! The changes listed here are not final.
 - Update package dependencies.
 
 ### Fixed
+- Admin: Show each option's price, the handling fee and the discount on a payment button's detail view.
 - Editor: Stop replacing Jetpack's editor data, which removed the Excerpt field from the post editor on sites that also use Jetpack.
+- Keep a payment button's maximum quantity between 1 and 100, as PayPal requires.
 - Keep the fields of a payment link that the block does not edit when the block is saved.
 - Load the block stylesheet only on pages that show the block.
+- Reset the block after its payment button is deleted, so saving the post keeps the button deleted. Empty blocks and paste-code buttons are skipped quietly on save.
 - Save a payment button with unpriced variants again.
+- Show a character counter and an error for Product ID and customer note labels instead of cutting off or allowing text over PayPal's limits.
+- Show an error for a repeated variant or option name, and save names without surrounding spaces.
+- Stop showing the payment link and Copy Link button under a published QR code.
 - Stop telling editors and authors that PayPal is disconnected when they simply do not manage the connection, and stop offering them a reconnect flow they cannot complete.
 
 ## 0.5.0 - 2026-10-14
