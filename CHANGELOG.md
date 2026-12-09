@@ -21,6 +21,7 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Call a PayPal payment a payment button everywhere, and payment links and buttons where both are meant. The admin page is now PayPal Payment Buttons.
 - Connection: Show a clear message when connecting the site to WordPress.com from the Connectors card fails, instead of WordPress.com's raw error text.
+- General: Update minimum WordPress version to 7.1, tested up to 7.2.
 - Move the connection panel's actions into the menus, drop the unused connect Success step, and show Sandbox under Log out for sandbox accounts.
 - Show a saved payment link's details below the style controls instead of above them.
 - Show the PayPal logo and a clearer connect message in the block's placeholder before PayPal is connected.
