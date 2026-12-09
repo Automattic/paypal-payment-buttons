@@ -65,9 +65,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-connection' => array(
-            'pretty_version' => '9.20.1',
-            'version' => '9.20.1.0',
-            'reference' => 'a83a8a9127359434ede95c43cc7b7ba839bea361',
+            'pretty_version' => '9.20.2-alpha.1796807010',
+            'version' => '9.20.2.0-alpha1796807010',
+            'reference' => '73eb65d17c63cd2e327f805cb02817a1f9b8c87c',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-connection',
             'aliases' => array(),
@@ -103,7 +103,7 @@
         'automattic/jetpack-paypal-payments' => array(
             'pretty_version' => '0.15.4-alpha.1796759104',
             'version' => '0.15.4.0-alpha1796759104',
-            'reference' => '57e92f3fe7b6be9756c3ed8f8566b9552a074746',
+            'reference' => '12ecf3fa0675690bde93e13265b9fccfb84fd55a',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-paypal-payments',
             'aliases' => array(),
@@ -112,7 +112,7 @@
         'automattic/jetpack-plans' => array(
             'pretty_version' => '0.16.2',
             'version' => '0.16.2.0',
-            'reference' => 'c636dd006b171aafd5526d657919a53eccd8c7d8',
+            'reference' => 'b5d0ea710a2ed5e090eb0631ac0c30847ec753ab',
             'type' => 'library',
             'install_path' => __DIR__ . '/../automattic/jetpack-plans',
             'aliases' => array(),
