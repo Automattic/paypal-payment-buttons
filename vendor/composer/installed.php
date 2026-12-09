@@ -22,7 +22,7 @@
         'automattic/jetpack-admin-ui' => array(
             'pretty_version' => '0.18.0-alpha.1796838597',
             'version' => '0.18.0.0-alpha1796838597',
-            'reference' => '5bc56b64d277385fc1ea698aed02119429e242e4',
+            'reference' => 'a40f624f224ef974440c4b81d4bec6dd5803b9b0',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-admin-ui',
             'aliases' => array(),
@@ -31,7 +31,7 @@
         'automattic/jetpack-assets' => array(
             'pretty_version' => '5.0.24',
             'version' => '5.0.24.0',
-            'reference' => '236a3437f25596576d07c8742b0789e984bd2f4d',
+            'reference' => '8dc09cfd964763df44c0553a40a5ef13f616a4f3',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-assets',
             'aliases' => array(),
@@ -65,9 +65,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-connection' => array(
-            'pretty_version' => '9.20.2-alpha.1796838597',
-            'version' => '9.20.2.0-alpha1796838597',
-            'reference' => '1de46e4e3237f343a675fb143b6255afe1156923',
+            'pretty_version' => '9.21.1-alpha.1796849728',
+            'version' => '9.21.1.0-alpha1796849728',
+            'reference' => 'f206d85c04cc1805ec0eb04a43495ae776f4f257',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-connection',
             'aliases' => array(),
@@ -92,9 +92,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-ip' => array(
-            'pretty_version' => '0.8.0',
-            'version' => '0.8.0.0',
-            'reference' => '026aac338cab722422a9fd0fcf28e4a93729e552',
+            'pretty_version' => '0.8.1',
+            'version' => '0.8.1.0',
+            'reference' => 'db7a3cfa37e158380fcaadd20696c9d2bdf7feb8',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-ip',
             'aliases' => array(),
@@ -103,7 +103,7 @@
         'automattic/jetpack-paypal-payments' => array(
             'pretty_version' => '0.15.4-alpha.1796759104',
             'version' => '0.15.4.0-alpha1796759104',
-            'reference' => '12ecf3fa0675690bde93e13265b9fccfb84fd55a',
+            'reference' => '130dff11a95fc4c0c49a9cf1743991f2d4526e9d',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-paypal-payments',
             'aliases' => array(),
@@ -112,7 +112,7 @@
         'automattic/jetpack-plans' => array(
             'pretty_version' => '0.16.2',
             'version' => '0.16.2.0',
-            'reference' => 'b5d0ea710a2ed5e090eb0631ac0c30847ec753ab',
+            'reference' => '6dc5e11d522ee62da55760d3fbd99772ea986c59',
             'type' => 'library',
             'install_path' => __DIR__ . '/../automattic/jetpack-plans',
             'aliases' => array(),
@@ -121,7 +121,7 @@
         'automattic/jetpack-redirect' => array(
             'pretty_version' => '4.0.1',
             'version' => '4.0.1.0',
-            'reference' => '1198235d94ffa9b091e016decd5377108f8109bd',
+            'reference' => '04ed001e2071ced82bdb6cd5df5740b94ee84100',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-redirect',
             'aliases' => array(),
@@ -137,9 +137,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-status' => array(
-            'pretty_version' => '7.1.2',
-            'version' => '7.1.2.0',
-            'reference' => '7d9d42ab8fa54c587e571c61ce6b88abd3ce9aee',
+            'pretty_version' => '7.1.3',
+            'version' => '7.1.3.0',
+            'reference' => 'f5a0e15c96289576829414751d474b08c0a1e0ea',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-status',
             'aliases' => array(),
