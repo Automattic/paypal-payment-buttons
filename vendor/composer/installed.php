@@ -101,9 +101,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-paypal-payments' => array(
-            'pretty_version' => '0.15.5-alpha.1797267417',
-            'version' => '0.15.5.0-alpha1797267417',
-            'reference' => '8fbe9b23afde858f98387b1b5c1045772b37cf8f',
+            'pretty_version' => '0.15.5-alpha.1797353702',
+            'version' => '0.15.5.0-alpha1797353702',
+            'reference' => 'bb8eb438e8973cd5355cddc44c9ea472d41576c7',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-paypal-payments',
             'aliases' => array(),
