@@ -20,9 +20,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-admin-ui' => array(
-            'pretty_version' => '0.18.2-alpha.1797500054',
-            'version' => '0.18.2.0-alpha1797500054',
-            'reference' => '901ea97844c229f2469e7bff670dbd6cd1c9ef2c',
+            'pretty_version' => '0.18.2',
+            'version' => '0.18.2.0',
+            'reference' => '9e827050756608eac7f5d26a985d434fe02ada91',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-admin-ui',
             'aliases' => array(),
@@ -65,9 +65,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-connection' => array(
-            'pretty_version' => '9.23.0',
-            'version' => '9.23.0.0',
-            'reference' => '96867dac1cb0e5614c8eccd3164d962023435090',
+            'pretty_version' => '9.23.1',
+            'version' => '9.23.1.0',
+            'reference' => '5b5dc4c07b8124786b0fce34d7e3a2ef818ae1fd',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-connection',
             'aliases' => array(),
@@ -103,7 +103,7 @@
         'automattic/jetpack-paypal-payments' => array(
             'pretty_version' => '0.15.7-alpha.1797533250',
             'version' => '0.15.7.0-alpha1797533250',
-            'reference' => 'd01f7aca3a2400798cf9b0fc3668b30775a241e3',
+            'reference' => '3e60d38c90e00d5bcf9b3b295484e2935acfbef5',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-paypal-payments',
             'aliases' => array(),
@@ -112,7 +112,7 @@
         'automattic/jetpack-plans' => array(
             'pretty_version' => '0.17.0',
             'version' => '0.17.0.0',
-            'reference' => '4e51817e45aa3a6e67cb805f606f3aa88d06a807',
+            'reference' => 'c87ca72a7ce5cd586f239fb667d25bbf99f1ea89',
             'type' => 'library',
             'install_path' => __DIR__ . '/../automattic/jetpack-plans',
             'aliases' => array(),
