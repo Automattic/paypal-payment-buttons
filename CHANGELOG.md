@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Security
+- Validate the hosted button ID before rendering a legacy button.
+
 ### Changed
 - Connection: Let any connected administrator transfer connection ownership, not only the current owner.
 - Update package dependencies.
