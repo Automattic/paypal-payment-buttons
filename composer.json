@@ -8,7 +8,7 @@
 		"automattic/jetpack-autoloader": "^6.0.5",
 		"automattic/jetpack-blocks": "^4.0.3",
 		"automattic/jetpack-composer-plugin": "^5.0.2",
-		"automattic/jetpack-paypal-payments": "^0.15.9"
+		"automattic/jetpack-paypal-payments": "^0.15.10-alpha"
 	},
 	"require-dev": {
 		"automattic/phpunit-select-config": "^1.0.13",
