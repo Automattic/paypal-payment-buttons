@@ -4,14 +4,14 @@
 	"license": "GPL-2.0-or-later",
 	"type": "wordpress-plugin",
 	"require": {
-		"automattic/jetpack-assets": "^5.0.28-alpha",
-		"automattic/jetpack-autoloader": "^6.0.5-alpha",
-		"automattic/jetpack-blocks": "^4.0.3-alpha",
-		"automattic/jetpack-composer-plugin": "^5.0.2-alpha",
-		"automattic/jetpack-paypal-payments": "^0.15.9-alpha"
+		"automattic/jetpack-assets": "^5.0.28",
+		"automattic/jetpack-autoloader": "^6.0.5",
+		"automattic/jetpack-blocks": "^4.0.3",
+		"automattic/jetpack-composer-plugin": "^5.0.2",
+		"automattic/jetpack-paypal-payments": "^0.15.9"
 	},
 	"require-dev": {
-		"automattic/phpunit-select-config": "^1.0.13-alpha",
+		"automattic/phpunit-select-config": "^1.0.13",
 		"yoast/phpunit-polyfills": "^4.0.0"
 	},
 	"minimum-stability": "dev",
