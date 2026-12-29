@@ -12,6 +12,9 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Update package dependencies.
 
+### Fixed
+- Format button and post counts with locale-aware number separators.
+
 ## 0.7.0 - 2026-12-17
 ### Security
 - Validate the hosted button ID before rendering a legacy button. [#56328]

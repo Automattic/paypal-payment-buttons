@@ -26,7 +26,7 @@ return array(
     ),
     'jetpack-paypal-payments' => array(
       'path' => 'jetpack_vendor/automattic/jetpack-paypal-payments',
-      'ver' => '0.15.10-alpha1798473350',
+      'ver' => '0.15.10-alpha1798547040',
     ),
   ),
   'paths' => array(
